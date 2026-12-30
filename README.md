@@ -1,107 +1,57 @@
-<!-- HEADER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=header"/>
+[![Vigneshwaran R · Full-stack developer and API integration · Chennai, India](banner.svg)](https://vigneshwaranr.vercel.app/projects)
 
-<!-- TYPING INTRO -->
-<div align="center">
+<p align="center">
+<a href="https://vigneshwaranr.vercel.app/"><img width="22%" src="assets/link0.svg" alt="Portfolio"></a>
+<a href="https://vigneshwaranr.vercel.app/assets/Vigneshwaran_Resume.pdf"><img width="22%" src="assets/link1.svg" alt="Résumé"></a>
+<a href="https://www.linkedin.com/in/vigneshwaran70/"><img width="22%" src="assets/link2.svg" alt="LinkedIn"></a>
+<a href="mailto:vigneshwaran7002@gmail.com"><img width="22%" src="assets/link3.svg" alt="Email"></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7B68EE&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Vigneshwaran+%F0%9F%91%8B;Full+Stack+Developer;AI+%26+Web+Enthusiast;Open+to+Remote+%26+Freelance)](https://github.com/Vigneshwaran2502)
+I study Computer Science and Engineering at **Easwari Engineering College** in Chennai. I’m a **Salesforce Certified MuleSoft Developer** who builds web apps and connects them to APIs. At Zidio, I connected Excel dashboards to REST APIs. In our college lab, I helped test whether a pump sent water to the right jar.
 
-</div>
+**Open to remote roles and freelance projects** · [Get in touch ↗](https://vigneshwaranr.vercel.app/contact)
 
----
+## Project Galaxy
 
-<!-- ABOUT -->
-CSE student and full-stack developer who builds web apps and AI-powered tools that actually solve things — not just look good in a portfolio.
+<table>
+<tr><td width="40%"><a href="https://greenledgerblockchain.netlify.app/"><img src="assets/greenledger.webp" alt="Open the GreenLedger demo"></a></td>
+<td><strong>01 · GreenLedger</strong><br><sub>React · Node.js · PostgreSQL</sub>
+<p>At 1M1B, I separated carbon records by category and added batch IDs so teams could trace individual batches.</p>
+<a href="https://greenledgerblockchain.netlify.app/">Live demo ↗</a> · <a href="https://github.com/Vigneshwaran2502/Blockchain">Code</a></td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1Cicz1xyU_xHJl9aCHtJGRH9ohH3yDL_3/view?usp=sharing"><img src="assets/mineloop.webp" alt="Watch the MineLoop prototype"></a></td>
+<td><strong>02 · MineLoop</strong><br><sub>Arduino Mega · Arduino Uno · Pump control</sub>
+<p>Our team tested water recovery after sand washing. I helped verify that all three water grades reached the right jars and Grade C returned for filtration.</p>
+<a href="https://drive.google.com/file/d/1Cicz1xyU_xHJl9aCHtJGRH9ohH3yDL_3/view?usp=sharing">Watch demo ↗</a> · <a href="https://vigneshwaranr.vercel.app/experience">Lab story</a></td></tr>
+<tr><td><a href="https://github.com/Vigneshwaran2502/FitSync"><img src="assets/fitsync.webp" alt="FitSync gym management platform"></a></td>
+<td><strong>03 · FitSync</strong><br><sub>MongoDB · Express · React · Node.js</sub>
+<p>Some gym members were missing from their trainers’ workout plans. I fixed how the dashboard loads assigned members and how trainers select exercises.</p>
+<a href="https://github.com/Vigneshwaran2502/FitSync">Explore code ↗</a></td></tr>
+</table>
 
-I work with the MERN stack, Python, and Java. Comfortable from database design to UI, and pushing into AI integrations. Currently hunting for **remote opportunities and freelance projects**.
+[Explore the full 3D project gallery ↗](https://vigneshwaranr.vercel.app/projects)
 
----
+## Developer toolkit
 
-## 🛠️ Tech Stack
+![React](assets/0.svg) ![TypeScript](assets/1.svg) ![Node.js](assets/2.svg) ![Express](assets/3.svg) ![Python](assets/4.svg) ![Java](assets/5.svg)
+![MuleSoft](assets/6.svg) ![PostgreSQL](assets/7.svg) ![MongoDB](assets/8.svg) ![Docker](assets/9.svg) ![Git](assets/10.svg)
 
-<!-- SKILL ICONS — auto-renders as icons grid -->
-<div align="center">
+## Credentials & recognition
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nodejs,express,python,java,mongodb,mysql,html,css,tailwind,git,github,vscode,postman,docker,gcp&theme=dark&perline=9)](https://skillicons.dev)
+| Achievement | Issuer |
+| --- | --- |
+| [Salesforce Certified MuleSoft Developer](https://vigneshwaranr.vercel.app/certifications) | Salesforce |
+| [CCNA: Introduction to Networks · Course badge](https://www.credly.com/badges/6bec8929-f3e3-4913-b686-549080f0c913) | Cisco Networking Academy |
+| [Top Performer · Batch 6](https://vigneshwaranr.vercel.app/experience) | 1M1B Green Internship |
 
-</div>
+## Coding activity
 
----
+![GitHub contribution calendar with a moving snake, active days, repository count and HackerRank progress](assets/activity.svg)
 
-## 🚀 Featured Projects
+[GitHub repositories](https://github.com/Vigneshwaran2502?tab=repositories) · [HackerRank](https://www.hackerrank.com/profile/vigneshwaran7001) · [LeetCode](https://leetcode.com/u/Vigneshwaran2007/)
 
-<div align="center">
+<details>
+<summary><strong>Beyond the code · From stage fright to hackathons</strong></summary>
 
-| Project | What It Does | Stack |
-|--------|-------------|-------|
-| [🛒 VendorMate](https://github.com/Vigneshwaran2502/Vendormate) | AI platform for street vendors — group buying, voice orders, offline mode, stock alerts | Node.js · Express · GCP |
-| [⚖️ Fair Sight](https://github.com/Vigneshwaran2502/Vigneshwaran2502) | ML fairness auditing tool — upload dataset, get bias metrics + full report | Python · Pandas · React |
-| [🌿 EcoSense](https://github.com/Vigneshwaran2502/ecosense-live) | Real-time environmental monitoring dashboard with live data visualization | TypeScript · React |
+Speak with Ikigai helped me get comfortable speaking in front of a room. [My photo journal](https://vigneshwaranr.vercel.app/gallery) follows that story through team presentations, hackathons and lab days.
 
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vigneshwaran2502&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7B68EE&icon_color=7B68EE&text_color=C9D1D9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vigneshwaran2502&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7B68EE&text_color=C9D1D9"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Vigneshwaran2502&theme=tokyonight&hide_border=true&background=0D1117&stroke=7B68EE&ring=7B68EE&fire=FF6B6B&currStreakLabel=7B68EE&v=1)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Vigneshwaran2502&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📌 Currently Working On
-
-- 🤖 AI recommendations & analytics module for VendorMate
-- 📚 Advanced DSA & System Design fundamentals  
-- 🌍 Contributing to open-source projects
-
----
-
-## 📬 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vigneshwaran70)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vigneshwaran7002@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vigneshwaran2502)
-
-</div>
-
----
-
-<!-- ACTIVITY GRAPH -->
-<div align="center">
-
-[![Vigneshwaran's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Vigneshwaran2502&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7B68EE&line=7B68EE&point=FF6B6B)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
-<!-- PROFILE VIEWS COUNTER -->
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Vigneshwaran2502&color=7B68EE&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
-
-<!-- FOOTER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=80&section=footer"/>
+</details>
